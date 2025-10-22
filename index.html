@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Shoes POS (Firebase)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Quagga for barcode camera scanning -->
+  <script src="https://unpkg.com/quagga@0.12.1/dist/quagga.min.js"></script>
+  <!-- Firebase SDK (v9 modular) -->
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Shoes POS (Firebase)</h1>
+      <div id="authBox"></div>
+    </header>
+
+    <nav id="nav">
+      <button data-view="addProduct">Add Product</button>
+      <button data-view="productList">Products</button>
+      <button data-view="billing">Billing</button>
+      <button data-view="sales">Sales</button>
+      <button data-view="lowStock">Low Stock</button>
+    </nav>
+
+    <main id="main"></main>
+  </div>
+</body>
+</html>
